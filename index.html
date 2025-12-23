@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+  <title>Popular Game Studio — mobilne gry na krótkie sesje i naturalny progres</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" type="image/png" href="./images/main-logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Boldonse&family=Coiny&family=Hanalei+Fill&family=Heebo:wght@100..900&family=Holtwood+One+SC&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Itim&family=Jacques+Francois+Shadow&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kavoon&family=Kumar+One&family=Kumbh+Sans:wght@100..900&family=Laila:wght@300;400;500;600;700&family=Lalezar&family=Limelight&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oxygen:wght@300;400;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rancho&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <header class="site-header">
+    <div class="site-header__container">
+
+      <div class="site-header__left">
+        <div class="site-header__logo">
+          <span class="site-header__title">Popular Game Studio</span>
+          <span class="site-header__tagline">Krótkie gry. Szybka radość.</span>
+        </div>
+      </div>
+
+      <nav class="site-header__nav">
+        <a href="index.html" class="site-header__link site-header__link--active">Start</a>
+        <a href="games.html" class="site-header__link">Gry</a>
+        <a href="about.html" class="site-header__link">Studio</a>
+        <a href="FAQ.html" class="site-header__link">FAQ</a>
+        <a href="contact.html" class="site-header__link">Kontakt</a>
+      </nav>
+
+      <div class="site-header__right">
+        <div class="site-header__badge">
+          <span class="site-header__pulse"></span>
+          Aktywne studio
+        </div>
+
+        <button class="site-header__burger" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <div class="mobile-menu__panel">
+
+      <div class="mobile-menu__header">
+        <span class="mobile-menu__brand">Popular Game Studio</span>
+        <span class="mobile-menu__desc">
+        Casualowe gry mobilne na krótkie sesje
+      </span>
+      </div>
+
+      <nav class="mobile-menu__nav">
+        <a href="index.html">Start</a>
+        <a href="games.html">Gry</a>
+        <a href="about.html">O studiu</a>
+        <a href="FAQ.html">FAQ</a>
+        <a href="contact.html">Kontakt</a>
+      </nav>
+
+      <a href="games.html" class="mobile-menu__cta">
+        Zobacz nasze gry
+      </a>
+
+    </div>
+  </div>
+
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero__container">
+
+        <div class="hero__header">
+          <span class="hero__eyebrow">Popular Game Studio</span>
+          <h1 class="hero__headline">
+            Krótkie gry.<br>
+            <span>Szybka satysfakcja.</span>
+          </h1>
+          <p class="hero__lead">
+            Tworzymy mobilne gry zaprojektowane z myślą o krótkich przerwach.
+            Proste zasady, natychmiastowa reakcja i płynny rytm rozgrywki —
+            dokładnie wtedy, gdy masz tylko kilka minut.
+          </p>
+        </div>
+
+        <div class="hero__body">
+
+          <div class="hero__features">
+            <div class="hero__feature">
+              <span class="hero__icon"></span>
+              <div class="hero__feature-text">
+                <strong>Natychmiastowy start</strong>
+                <p>Bez tutoriali i zbędnych ekranów — zaczynasz grać od razu.</p>
+              </div>
+            </div>
+
+            <div class="hero__feature">
+              <span class="hero__icon"></span>
+              <div class="hero__feature-text">
+                <strong>Czytelne pętle</strong>
+                <p>Każda sesja daje jasny cel i szybki feedback.</p>
+              </div>
+            </div>
+
+            <div class="hero__feature">
+              <span class="hero__icon"></span>
+              <div class="hero__feature-text">
+                <strong>Uczciwy progres</strong>
+                <p>Trudność rośnie naturalnie, bez sztucznych blokad.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__orb"></div>
+            <img src="images/hero-image%20.png" alt="">
+          </div>
+
+        </div>
+
+        <div class="hero__footer">
+          <a href="games.html" class="hero__action">
+            Odkryj nasze gry
+          </a>
+
+          <div class="hero__metrics">
+            <div class="hero__metric">
+              <strong data-count="30" data-suffix="s">0</strong>
+              <span>do wejścia w flow</span>
+            </div>
+            <div class="hero__metric">
+              <strong data-count="6">0</strong>
+              <span>gier mobilnych</span>
+            </div>
+            <div class="hero__metric">
+              <strong data-count="0">0</strong>
+              <span>zbędnych kroków</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="principles">
+      <div class="principles__container">
+
+        <div class="principles__intro">
+          <span class="principles__eyebrow">Nasze podejście</span>
+          <h2 class="principles__headline">
+            Prosto zaprojektowane.<br>
+            <span>Świadomie wciągające.</span>
+          </h2>
+          <p class="principles__lead">
+            W Popular Game Studio projektujemy gry jako zwarte,
+            intensywne doświadczenia. Każda mechanika ma sens,
+            każde kliknięcie daje reakcję, a każda minuta
+            przynosi satysfakcję.
+          </p>
+        </div>
+
+        <div class="principles__flow">
+
+          <div class="principles__step">
+            <div class="principles__index">01</div>
+            <h3 class="principles__title">Szybkie wejście</h3>
+            <p class="principles__desc">
+              Gracz rozumie cel natychmiast. Bez instrukcji,
+              bez zbędnych ekranów — tylko czysta rozgrywka.
+            </p>
+          </div>
+
+          <div class="principles__step">
+            <div class="principles__index">02</div>
+            <h3 class="principles__title">Rytm i koncentracja</h3>
+            <p class="principles__desc">
+              Tempo narasta naturalnie. Krótkie pętle
+              budują skupienie i efekt flow
+              już po kilkudziesięciu sekundach.
+            </p>
+          </div>
+
+          <div class="principles__step">
+            <div class="principles__index">03</div>
+            <h3 class="principles__title">Powód, by wrócić</h3>
+            <p class="principles__desc">
+              Progres jest uczciwy i czytelny.
+              Zawsze wiesz, co poprawić
+              i dlaczego kolejna próba ma sens.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="principles__evidence">
+
+          <div class="principles__metric">
+            <strong>90 s</strong>
+            <span>do pełnego skupienia</span>
+          </div>
+
+          <div class="principles__metric">
+            <strong>3</strong>
+            <span>poziomy motywacji</span>
+          </div>
+
+          <div class="principles__metric">
+            <strong>∞</strong>
+            <span>ścieżek rozwoju</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="systems">
+      <div class="systems__container">
+
+        <div class="systems__intro">
+          <span class="systems__eyebrow">Projektowanie rozgrywki</span>
+          <h2 class="systems__headline">
+            Systemy, które<br>
+            <span>prowadzą gracza naturalnie</span>
+          </h2>
+          <p class="systems__lead">
+            W Popular Game Studio budujemy gry jako połączone systemy,
+            które rozwijają się razem z graczem. Każda mechanika
+            wzmacnia doświadczenie i zachęca do dalszej gry
+            bez wymuszania tempa.
+          </p>
+        </div>
+
+        <div class="systems__stack">
+
+          <div class="systems__block">
+            <div class="systems__badge">01</div>
+            <h3 class="systems__title">Stabilny rytm</h3>
+            <p class="systems__text">
+              Rozgrywka rozwija się płynnie. Tempo jest kontrolowane,
+              a trudność rośnie stopniowo, dając graczowi
+              poczucie panowania nad sytuacją.
+            </p>
+          </div>
+
+          <div class="systems__block">
+            <div class="systems__badge">02</div>
+            <h3 class="systems__title">Reakcja systemu</h3>
+            <p class="systems__text">
+              Każda decyzja wywołuje natychmiastową odpowiedź —
+              wizualną lub mechaniczną. Gracz zawsze rozumie,
+              dlaczego coś się wydarzyło.
+            </p>
+          </div>
+
+          <div class="systems__block">
+            <div class="systems__badge">03</div>
+            <h3 class="systems__title">Powrót z sensem</h3>
+            <p class="systems__text">
+              Systemy odkrywają nowe warstwy z czasem.
+              Każda kolejna sesja wnosi coś nowego,
+              bez sztucznego wydłużania rozgrywki.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="games">
+      <div class="games__container">
+
+        <div class="games__header">
+          <span class="games__eyebrow">Nasze gry</span>
+          <h2 class="games__title">
+            Krótkie sesje.<br>
+            Wyraźna satysfakcja.
+          </h2>
+          <p class="games__subtitle">
+            Każda gra Popular Game Studio została zaprojektowana
+            z myślą o szybkiej rozgrywce i natychmiastowym efekcie.
+            Proste zasady, krótki czas sesji i czytelny cel.
+          </p>
+        </div>
+
+        <div class="games__grid">
+
+          <article class="game-card">
+            <div class="game-card__media">
+              <img src="images/game1.png" alt="Zoo Clean – Power Washer">
+              <span class="game-card__tag">Casual · Simulator</span>
+            </div>
+
+            <div class="game-card__body">
+              <h3 class="game-card__name">Zoo Clean – Power Washer</h3>
+              <p class="game-card__desc">
+                Relaksująca gra polegająca na czyszczeniu obiektów
+                w zoo za pomocą myjki ciśnieniowej.
+                Każda akcja daje widoczny efekt i satysfakcję.
+              </p>
+
+              <ul class="game-card__list">
+                <li>Widoczny efekt czyszczenia</li>
+                <li>Spokojne tempo</li>
+                <li>Krótki czas sesji</li>
+              </ul>
+
+              <span class="game-card__focus">Relaks · Satysfakcja</span>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="game-card__media">
+              <img src="images/game2.png" alt="Please Answer – Video Trivia">
+              <span class="game-card__tag">Quiz · Trivia</span>
+            </div>
+
+            <div class="game-card__body">
+              <h3 class="game-card__name">Please Answer – Video Trivia</h3>
+              <p class="game-card__desc">
+                Dynamiczny quiz oparty na krótkich materiałach wideo.
+                Każde pytanie wymaga szybkiej reakcji
+                i pełnego skupienia.
+              </p>
+
+              <ul class="game-card__list">
+                <li>Format wideo</li>
+                <li>Szybkie rundy</li>
+                <li>Test refleksu</li>
+              </ul>
+
+              <span class="game-card__focus">Reakcja · Skupienie</span>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <div class="game-card__media">
+              <img src="images/game3.png" alt="Traffic Jam: Car Escape">
+              <span class="game-card__tag">Puzzle · Logic</span>
+            </div>
+
+            <div class="game-card__body">
+              <h3 class="game-card__name">Traffic Jam: Car Escape</h3>
+              <p class="game-card__desc">
+                Logiczna gra polegająca na wydostaniu pojazdu
+                z zatłoczonego ruchu ulicznego.
+                Krótkie poziomy wymagają planowania i przewidywania.
+              </p>
+
+              <ul class="game-card__list">
+                <li>Krótkie zagadki</li>
+                <li>Rosnąca trudność</li>
+                <li>Czytelne zasady</li>
+              </ul>
+
+              <span class="game-card__focus">Logika · Planowanie</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="foundations">
+      <div class="foundations__container">
+
+        <div class="foundations__intro">
+          <span class="foundations__eyebrow">Fundamenty projektowe</span>
+          <h2 class="foundations__headline">
+            Czytelność systemów.<br>
+            Spokojny rytm.<br>
+            Trwała satysfakcja.
+          </h2>
+          <p class="foundations__lead">
+            W Popular Game Studio projektujemy gry w oparciu
+            o jasne zasady i szacunek do czasu gracza.
+            Każda mechanika ma sens, a każda sesja
+            prowadzi do realnego postępu.
+          </p>
+        </div>
+
+        <div class="foundations__grid">
+
+          <article class="foundation">
+            <span class="foundation__index">01</span>
+            <h3 class="foundation__title">Natychmiastowe zrozumienie</h3>
+            <p class="foundation__text">
+              Gracz rozumie cel od pierwszych sekund.
+              Zamiast instrukcji — intuicyjne decyzje
+              i naturalne prowadzenie rozgrywki.
+            </p>
+            <span class="foundation__effect">Szybki start</span>
+          </article>
+
+          <article class="foundation">
+            <span class="foundation__index">02</span>
+            <h3 class="foundation__title">Celowe mechaniki</h3>
+            <p class="foundation__text">
+              Każdy system wspiera progres i nie istnieje
+              bez powodu. Złożoność pojawia się stopniowo,
+              tylko wtedy, gdy ma sens.
+            </p>
+            <span class="foundation__effect">Jasne cele</span>
+          </article>
+
+          <article class="foundation">
+            <span class="foundation__index">03</span>
+            <h3 class="foundation__title">Rozwój razem z graczem</h3>
+            <p class="foundation__text">
+              Rozgrywka reaguje na styl gry
+              i z czasem odsłania nowe możliwości,
+              zachowując spójność doświadczenia.
+            </p>
+            <span class="foundation__effect">Ewolucja systemu</span>
+          </article>
+
+          <article class="foundation">
+            <span class="foundation__index">04</span>
+            <h3 class="foundation__title">Zbalansowane tempo</h3>
+            <p class="foundation__text">
+              Rytm sesji dopasowany jest do krótkiej gry.
+              Bez presji, bez zmęczenia —
+              komfortowa rozgrywka od początku do końca.
+            </p>
+            <span class="foundation__effect">Komfort gracza</span>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="faq">
+      <div class="faq__container">
+
+        <div class="faq__intro">
+          <span class="faq__eyebrow">Pytania i odpowiedzi</span>
+          <h2 class="faq__headline">
+            Jak gra się<br>
+            w nasze gry?
+          </h2>
+          <p class="faq__lead">
+            Kilka krótkich odpowiedzi, które wyjaśniają
+            nasze podejście do projektowania,
+            rytm rozgrywki i sposób myślenia o graczu.
+          </p>
+        </div>
+
+        <div class="faq__list">
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__question">
+            Czym wyróżniają się gry Popular Game Studio?
+          </span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__body">
+              Projektujemy gry z myślą o krótkich sesjach.
+              Proste zasady, szybki start i systemy,
+              które nagradzają regularny powrót,
+              bez presji długiego grania.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__question">
+            Czy kilka minut gry ma sens?
+          </span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__body">
+              Tak. Każda gra została zaprojektowana tak,
+              aby nawet krótka sesja dawała
+              wyraźne poczucie postępu i satysfakcji.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__question">
+            Czy gry wymagają codziennego grania?
+          </span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__body">
+              Nie. Gry nie karzą za przerwy
+              i nie wymuszają codziennej aktywności.
+              Wracasz wtedy, kiedy masz ochotę.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__question">
+            Jak wygląda progres w dłuższym czasie?
+          </span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__body">
+              Systemy rozwijają się stopniowo.
+              Początkowo są proste,
+              a z czasem odsłaniają nowe możliwości,
+              bez nagłych skoków trudności.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__question">
+            Dla kogo są te gry?
+          </span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__body">
+              Dla graczy casualowych,
+              jak i dla osób, które lubią
+              stopniowe opanowywanie mechanik
+              i krótkie, powtarzalne sesje.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-item__head">
+          <span class="faq-item__question">
+            Na jakich urządzeniach można grać?
+          </span>
+              <span class="faq-item__icon"></span>
+            </button>
+            <div class="faq-item__body">
+              Gry są dostępne na urządzeniach mobilnych
+              z systemem Android
+              i zoptymalizowane pod płynną rozgrywkę.
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing__container">
+
+        <div class="closing__grid">
+
+          <div class="closing__side">
+            <span class="closing__brand">Popular Game Studio</span>
+
+            <h2 class="closing__headline">
+              Krótkie gry<br>
+              dla prawdziwych przerw
+            </h2>
+
+            <p class="closing__desc">
+              Projektujemy mobilne doświadczenia,
+              które nie wymagają przygotowania ani długiego zaangażowania.
+              Każda sesja ma sens — nawet ta najkrótsza.
+            </p>
+          </div>
+
+          <div class="closing__actions">
+
+            <a href="games.html" class="closing__cta closing__cta--primary">
+              Przejdź do gier
+              <span class="closing__cta-note">6 tytułów mobilnych</span>
+            </a>
+
+            <a href="contact.html" class="closing__cta closing__cta--secondary">
+              Kontakt i współpraca
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="closing__footnote">
+          Gry tworzone z myślą o rytmie dnia,
+          nie o czasie spędzonym w aplikacji.
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+
+      <div class="footer__main">
+
+        <div class="footer__brand">
+          <span class="footer__name">Popular Game Studio</span>
+          <p class="footer__mission">
+            Projektujemy mobilne gry oparte na krótkich sesjach,
+            naturalnym rytmie i systemach,
+            które dają satysfakcję bez presji czasu.
+          </p>
+        </div>
+
+        <nav class="footer__links">
+          <a href="index.html">Start</a>
+          <a href="games.html">Gry</a>
+          <a href="about.html">Studio</a>
+          <a href="FAQ.html">FAQ</a>
+          <a href="contact.html">Kontakt</a>
+        </nav>
+
+      </div>
+
+      <div class="footer__meta">
+
+      <span class="footer__copy">
+        © 2025 Popular Game Studio
+      </span>
+
+        <div class="footer__legal">
+          <a href="privacy.html">Polityka prywatności</a>
+          <a href="terms.html">Warunki</a>
+          <a href="cookie.html">Cookies</a>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+</div>
+
+<div class="cookie" id="cookie">
+  <div class="cookie__container">
+
+    <div class="cookie__text">
+      <span class="cookie__eyebrow">Cookies</span>
+      <p class="cookie__desc">
+        Używamy wyłącznie niezbędnych plików cookies,
+        aby strona działała poprawnie.
+        Szczegóły znajdziesz w
+        <a href="privacy.html">polityce prywatności</a>.
+      </p>
+    </div>
+
+    <div class="cookie__actions">
+      <button class="cookie__btn cookie__btn--ghost" id="cookieDecline">
+        Odrzuć
+      </button>
+      <button class="cookie__btn cookie__btn--primary" id="cookieAccept">
+        Akceptuj
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll(".hero__metric strong");
+    let started = false;
+
+    const animate = () => {
+      counters.forEach(counter => {
+        const target = parseInt(counter.dataset.count, 10);
+        const suffix = counter.dataset.suffix || "";
+        const duration = 1200;
+        const startTime = performance.now();
+
+        const update = time => {
+          const progress = Math.min((time - startTime) / duration, 1);
+          const value = Math.floor(progress * target);
+          counter.textContent = value + suffix;
+
+          if (progress < 1) {
+            requestAnimationFrame(update);
+          } else {
+            counter.textContent = target + suffix;
+          }
+        };
+
+        requestAnimationFrame(update);
+      });
+    };
+
+    const observer = new IntersectionObserver(entries => {
+      if (entries[0].isIntersecting && !started) {
+        started = true;
+        animate();
+      }
+    }, { threshold: 0.4 });
+
+    observer.observe(document.querySelector(".hero__metrics"));
+  });
+</script>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
